@@ -6,7 +6,7 @@
 **Original mod** World Long Sword by Dongfang Su (东方溯)  
 [Follow EROSBRAGI on Bilibili](https://space.bilibili.com/209633248)
 
-A **Guild Style Long Sword mod for MHGU Android Recomp**, adapted from Dongfang Su (东方溯)’s World Long Sword mod. It adds Rise-inspired draw double slashes, Special Sheathe, Iai follow-ups, Foresight Slash, and a Spirit Thrust into Spirit Helm Breaker route. The package includes hunter voice cues, move sound effects, and controller rumble support.
+A **Long Sword mod for MHGU Android Recomp**, adapted from Dongfang Su (东方溯)’s World Long Sword mod. It adds Rise-inspired draw double slashes, Special Sheathe, Iai follow-ups, Foresight Slash, and a Spirit Thrust into Spirit Helm Breaker route. The package includes hunter voice cues, move sound effects, and controller rumble support.
 
 ### Combo routes
 
@@ -29,12 +29,12 @@ Foresight Slash requires an attack follow-up and cannot chain into itself. It no
 
 ### Download and installation
 
-Download the Android Recomp package from [GitHub Releases](https://github.com/EROSBRAGI/MHGU-MHR-Longsword-Style/releases/latest).
+Download the [v1.0.3 Android Recomp ZIP](https://github.com/EROSBRAGI/MHGU-MHR-Longsword-Style/releases/download/MHGU/MHGU-MHR-Longsword-Style-Android-Recomp-v1.0.3.zip).
 
-`MHGU-MHR-Longsword-Style-Android-Recomp.zip`  
-SHA-256 `e7322fc974f85c135227b9af980fbb18f4e85d1c5f3fe441a2ba93a97304485d`
+`MHGU-MHR-Longsword-Style-Android-Recomp-v1.0.3.zip`  
+SHA-256 `18c960ef08e7d45e78ebd4e12a1fd8d9d26f617a6afaf8b2b39a64d1790f0d39`
 
-Extract the Android Recomp package. Place the mod folder that contains `romfs` in the game's `mods` directory and enable it in the mod list. Move any previous copy out of `mods` first. Enable this mod separately from Wilds Long Sword or other mods that replace the same Long Sword resources and plugin entry points.
+Extract the Android Recomp package. Place the mod folder that contains `romfs` in the game's `mods` directory and enable it in the mod list. Move any previous copy out of `mods` first. After updating, select **New World Style** below **Alchemy** in the Long Sword style menu. Enable this mod separately from Wilds Long Sword or other mods that replace the same Long Sword resources and plugin entry points.
 
 ## 中文
 
@@ -42,7 +42,7 @@ Extract the Android Recomp package. Place the mod folder that contains `romfs` i
 **原作** 东方溯的「世界太刀」模组  
 [B 站关注 EROSBRAGI](https://space.bilibili.com/209633248)
 
-这是面向 **MHGU Android Recomp** 的公会风格太刀模组。在东方溯的「世界太刀」基础上改进，加入崛起风格的拔刀二连斩、特殊纳刀、居合、见切，以及气刃突刺接气刃兜割。安装包包含人物语音、招式音效和手柄震动适配。
+这是面向 **MHGU Android Recomp** 的太刀模组。在东方溯的「世界太刀」基础上改进，加入崛起风格的拔刀二连斩、特殊纳刀、居合、见切，以及气刃突刺接气刃兜割。安装包包含人物语音、招式音效和手柄震动适配。
 
 ### 派生逻辑
 
@@ -65,9 +65,9 @@ Extract the Android Recomp package. Place the mod folder that contains `romfs` i
 
 ### 下载与安装
 
-在 [GitHub Releases](https://github.com/EROSBRAGI/MHGU-MHR-Longsword-Style/releases/latest) 下载 Android Recomp 安装包。
+下载 [v1.0.3 Android Recomp 安装包](https://github.com/EROSBRAGI/MHGU-MHR-Longsword-Style/releases/download/MHGU/MHGU-MHR-Longsword-Style-Android-Recomp-v1.0.3.zip)。
 
-`MHGU-MHR-Longsword-Style-Android-Recomp.zip`  
-SHA-256 `e7322fc974f85c135227b9af980fbb18f4e85d1c5f3fe441a2ba93a97304485d`
+`MHGU-MHR-Longsword-Style-Android-Recomp-v1.0.3.zip`  
+SHA-256 `18c960ef08e7d45e78ebd4e12a1fd8d9d26f617a6afaf8b2b39a64d1790f0d39`
 
-解压 Android Recomp 安装包，把含 `romfs` 的模组文件夹放入游戏的 `mods` 目录，并在模组列表中启用。若已安装旧版，请先把旧版移出 `mods`。荒野太刀等替换同一太刀资源和插件入口的模组须分开启用。
+解压 Android Recomp 安装包，把含 `romfs` 的模组文件夹放入游戏的 `mods` 目录，并在模组列表中启用。若已安装旧版，请先把旧版移出 `mods`。更新后，在太刀风格选单里选择「炼金」下方的「新大陆风格」。荒野太刀等替换同一太刀资源和插件入口的模组须分开启用。
